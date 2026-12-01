@@ -52,6 +52,7 @@ Each chapter agent must receive:
 - the exact chapter file it owns;
 - the chapter's role in the whole manuscript;
 - required source files and evidence IDs;
+- the wording and sentence guidance in [writing-core](../writing-core/SKILL.md#用词与句子);
 - paragraph-level argument chain, not a list of section labels;
 - minimum prose length from `plan/chapter-architecture.md`;
 - prohibited wording and prohibited structure;
@@ -91,7 +92,7 @@ The controller must record this in `plan/chapter-agent-provenance.md`. A chapter
 | 检查项 | 说明 |
 |--------|------|
 | 去AI化 | 无机械过渡词、无空壳强调句 |
-| 语言流畅 | 无重复表达、无冗余 |
+| 语言清楚 | 用词常见，长句易读，保留必要的术语和限定条件 |
 | 学术表达 | 使用"本文"、"本研究"等客观表述 |
 | 段落结构 | 优先连贯段落，不使用列表堆砌 |
 | 引用真实 | 所有引用可追溯，无编造 |
@@ -151,11 +152,13 @@ digraph writing_chapters {
 > 
 > 请确认这些要点，或告诉我需要调整的内容："
 
-### 3. 调用学科模块
+### 3. 读取写作规范
+
+各学科都先读取 [writing-core](../writing-core/SKILL.md#用词与句子)，再按下表补充学科要求。
 
 | 学科领域 | 调用模块 |
 |----------|----------|
-| 工科、理科 | writing-core |
+| 工科、理科 | writing-core 即可 |
 | 文科 | writing-humanities |
 | 社科 | writing-humanities（侧重数据）|
 | 医学 | writing-medical |

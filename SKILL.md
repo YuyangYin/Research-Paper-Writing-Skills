@@ -12,7 +12,7 @@ allowed-tools: Read Write Edit Bash WebSearch
 
 - **流程优于即兴** — 头脑风暴先行，结构确认再写作
 - **证据优于声称** — 引用可追溯，绝不编造文献
-- **简洁优于复杂** — 去AI化写作，拒绝机械表达
+- **表达清楚** — 用常见词和易读的句子写清楚研究内容
 - **确认优于假设** — 每章用户确认，避免返工
 
 ## 新架构（v3.0）
@@ -150,7 +150,7 @@ allowed-tools: Read Write Edit Bash WebSearch
 
 **阶段二：质量检查**
 - 去 AI 化：无机械过渡词、无空壳强调句
-- 语言流畅：无重复表达、无冗余
+- 语言清楚：用常见词，拆开难读的长句，保留必要的术语和限定
 - 学术表达：使用"本文"、"本研究"等客观表述
 - 段落结构：优先连贯段落，不使用列表堆砌
 
@@ -176,6 +176,8 @@ allowed-tools: Read Write Edit Bash WebSearch
 | LaTeX指南 | `modules/latex-guide.md` |
 
 ## 输出规范
+
+中英文写作、翻译和润色都遵循 [核心写作规范](skills/writing-core/SKILL.md#用词与句子)。
 
 ### 去 AI 化
 - 禁用机械过渡词：首先、其次、最后、此外

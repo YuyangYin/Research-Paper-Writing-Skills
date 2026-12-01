@@ -5,7 +5,7 @@ description: Use for translation, polishing, or de-AI-ification of academic text
 
 # 写作提示词集合
 
-本技能整合了顶尖研究机构和高校研究员日常使用的论文写作提示词。
+这些模板用于论文翻译、润色和改写。使用时参考 [核心写作规范](../writing-core/SKILL.md#用词与句子)。
 
 ## 一、翻译类
 
@@ -20,7 +20,7 @@ description: Use for translation, polishing, or de-AI-ification of academic text
 
 # Constraints
 1. 不使用加粗、斜体或引号
-2. 逻辑严谨，用词准确，使用常见单词
+2. 用常见且准确的词，保留专业术语。拆开难读的长句，保留原文的逻辑和限定条件
 3. 不使用\item列表，使用连贯段落
 4. 去除"AI味"，行文自然
 
@@ -40,7 +40,7 @@ description: Use for translation, polishing, or de-AI-ification of academic text
 
 # Constraints
 1. 删除所有\cite{}、\ref{}等命令
-2. 严格直译，不进行润色
+2. 忠实翻译原文。可拆开难读的长句，保留原文的术语、条件和逻辑
 3. 只输出纯中文文本段落
 ```
 
@@ -56,7 +56,7 @@ description: Use for translation, polishing, or de-AI-ification of academic text
 请对【英文LaTeX代码片段】进行深度润色与重写。
 
 # Constraints
-1. 调整句式结构，增强正式性与逻辑连贯性
+1. 使用常见且准确的词。拆开难读的长句，保留专业术语、限定条件和句间关系
 2. 彻底修正所有语法错误
 3. 使用标准学术书面语，禁用缩写形式
 4. 保留原文LaTeX命令
@@ -77,7 +77,7 @@ description: Use for translation, polishing, or de-AI-ification of academic text
 请对【中文论文段落】进行专业审视与润色。
 
 # Constraints
-1. 仅修正口语化表达、语法错误、逻辑断层
+1. 修正口语化表达、语法错误和逻辑断层。换掉可替代的生僻词，拆开难读的长句，保留术语和限定条件
 2. 原文已清晰则保留原样
 3. 使用中文全角标点
 
@@ -98,7 +98,7 @@ description: Use for translation, polishing, or de-AI-ification of academic text
 请对【英文LaTeX代码片段】进行"去AI化"重写。
 
 # Constraints
-1. 避免使用被滥用的词汇（leverage, delve into, tapestry等）
+1. 优先使用常见词。拆开难读的长句，保留专业术语、事实和限定条件
 2. 将item内容转化为连贯段落
 3. 删除机械连接词（First and foremost等）
 4. 原文已自然则保留
@@ -113,7 +113,7 @@ description: Use for translation, polishing, or de-AI-ification of academic text
 
 | 避免使用 | 推荐替换 |
 |----------|----------|
-| leverage | use, employ |
+| leverage | use |
 | delve into | investigate, examine |
 | tapestry | context, framework |
 | underscore | highlight, show |
@@ -139,7 +139,7 @@ description: Use for translation, polishing, or de-AI-ification of academic text
 3. 使用连续段落，不使用项目符号，不使用加粗、斜体。
 4. 避免"首先、其次、最后、此外、另外、接下来、总之"等机械连接词，改用语义自然的承接。
 5. 避免"值得注意的是、需要指出的是、重要的是、必须强调的是"等空壳句式。
-6. 减少英文直译式语序，不把每句话都改成"对象-动作-结论"的机械短句。
+6. 用中文常见的词和语序。把层层嵌套的长句拆开，保留条件和结论之间的关系。
 7. 避免审稿回复式表达。正文中不要写成"该指标反映的是""不能理解为""用于避免口径悬空"，应改为自然叙述。
 8. 保持判断克制。涉及效果、提升、贡献或应用意义时，优先使用具体指标、现象和边界支撑，不写空泛拔高。
 9. 如果原文虽然略显啰嗦但信息完整、语序自然，可以只做轻微调整；不要为了显得精炼而压掉必要信息。

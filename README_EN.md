@@ -48,7 +48,7 @@ By default, Skill outputs are project files — not finished Word documents.
 
 ## De-AI Writing Boundaries
 
-De-AI writing here does not mean shortening the text. Unless the user explicitly asks for a shorter version, the Skill should not remove facts, data, limiting conditions, or explanatory sentences. Research objects, data ranges, sample definitions, method conditions, metric meanings, experiment boundaries, conclusion limits, and domain-specific terms should remain intact. Language edits serve natural expression, clear logic, and stable wording.
+Use familiar, precise words when drafting, translating, or editing in Chinese or English. Give each sentence one main point. Split sentences that are hard to follow. Keep technical terms, facts, data, experimental conditions, and the limits of each conclusion. Adjust the overall length as requested.
 
 Paper prose should stay in continuous paragraphs instead of becoming a stack of bullet points, and it should not rely on bold or italic styling to create emphasis. The writing avoids mechanical transitions such as "first", "second", "finally", "in addition", and "in conclusion", and it also avoids empty framing phrases such as "it is worth noting that" or "it should be pointed out that". If the original text is complete and naturally ordered but slightly wordy, the safer edit is a light cleanup rather than cutting useful information for the sake of looking concise.
 
