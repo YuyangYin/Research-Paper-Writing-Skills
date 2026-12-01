@@ -177,7 +177,7 @@ allowed-tools: Read Write Edit Bash WebSearch
 
 ## 输出规范
 
-中英文写作、翻译和润色都遵循 [核心写作规范](skills/writing-core/SKILL.md#用词与句子)。
+中英文写作、翻译和润色都遵循 [核心写作规范](skills/writing-core/SKILL.md#用词与句子)。起草和修改论文时，按 [发布会原则](skills/writing-core/references/presentation-principle.md) 组织主线。只检查防御性写作时，按同一指南逐处给出最小改法。
 
 ### 去 AI 化
 - 禁用机械过渡词：首先、其次、最后、此外

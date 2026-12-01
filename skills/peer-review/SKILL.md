@@ -1,11 +1,15 @@
 ---
 name: peer-review
-description: Use before submission or when reviewing papers - provides evaluation checklists, bias detection, and self-review templates
+description: Use before submission or when reviewing papers for rigor, clarity, or defensive writing. Covers self-review and minimal line edits.
 ---
 
 # 同行评审与自审
 
 本技能提供论文评审、自我审视和批判性分析的完整指南。
+
+## 防御性写作检查
+
+用户要求查找防御性写作、去掉自我削弱表达或按发布会原则审查时，读取 [发布会原则与防御性写作检查](../writing-core/references/presentation-principle.md)。按原文顺序逐处报告位置、原句、问题和最小改法。保留作者用词、段落结构和必要的事实限定。
 
 ## Checklist
 

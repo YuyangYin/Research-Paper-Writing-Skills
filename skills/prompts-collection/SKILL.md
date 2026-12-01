@@ -5,7 +5,7 @@ description: Use for translation, polishing, or de-AI-ification of academic text
 
 # 写作提示词集合
 
-这些模板用于论文翻译、润色和改写。使用时参考 [核心写作规范](../writing-core/SKILL.md#用词与句子)。
+这些模板用于论文翻译、润色和改写。使用时参考 [核心写作规范](../writing-core/SKILL.md#用词与句子)。只检查防御性表达时，使用 [逐处检查流程](../writing-core/references/presentation-principle.md#如何逐处检查)。
 
 ## 一、翻译类
 

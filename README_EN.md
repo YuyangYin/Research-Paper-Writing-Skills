@@ -52,6 +52,10 @@ Use familiar, precise words when drafting, translating, or editing in Chinese or
 
 Paper prose should stay in continuous paragraphs instead of becoming a stack of bullet points, and it should not rely on bold or italic styling to create emphasis. The writing avoids mechanical transitions such as "first", "second", "finally", "in addition", and "in conclusion", and it also avoids empty framing phrases such as "it is worth noting that" or "it should be pointed out that". If the original text is complete and naturally ordered but slightly wordy, the safer edit is a light cleanup rather than cutting useful information for the sake of looking concise.
 
+## Paper Narrative and Defensive Writing
+
+Build the paper around its strongest supported contribution. Open the abstract and introduction with the problem, the gap, and the approach, then state the strongest result. A defensive writing review flags each issue and suggests the smallest edit that preserves the author’s wording and paragraph structure. See the [presentation principle](skills/writing-core/references/presentation-principle.md).
+
 ## Important Boundaries (Read First)
 
 1. The Skill does not automatically generate or write directly to `.docx` files by default.  

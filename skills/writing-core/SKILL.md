@@ -21,6 +21,10 @@ description: Use when drafting, translating, or revising academic papers in Chin
 
 英文示例：“We tested four models on images at their original resolution and after downsampling. Accuracy dropped for three models after downsampling.”
 
+## 发布会原则
+
+起草、修改或审查论文时，读取 [发布会原则与防御性写作检查](references/presentation-principle.md)。围绕证据最充分的优势写，按“问题 → 缺口 → 本文方案 → 证据”展开。检查防御性表达时逐处提出最小改法，保留作者用词、段落结构和必要的事实限定。
+
 ## 一、去AI化语言规范
 
 ### 1.1 禁用表达

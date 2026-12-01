@@ -30,7 +30,7 @@ The protocol must include:
 - Generalization or robustness checks.
 - Explainability evaluation if XAI is a contribution.
 
-Each contribution in Introduction must map to at least one experiment or limitation note.
+Each contribution in Introduction must map to at least one experiment or limitation note. Use the [presentation principle](../writing-core/references/presentation-principle.md) to give each experiment a role in the argument and choose metrics that fit the research question.
 
 ## Recommended Experiment Gates
 
@@ -100,8 +100,10 @@ Model architecture and flow diagrams use `figures-diagram` prompts instead of sy
 For real data:
 
 ```text
-The method achieves X under condition Y, compared with baseline Z. The improvement is mainly associated with [module], while [failure case] remains visible in [metric].
+Under condition Y, the method achieves X on [metric], compared with [value] for baseline Z. The ablation in Table N links this gain to [module].
 ```
+
+Use the ablation sentence when the evidence supports the explanation. If a result changes the scope of the claim, state the metric and conditions plainly.
 
 For planning data:
 

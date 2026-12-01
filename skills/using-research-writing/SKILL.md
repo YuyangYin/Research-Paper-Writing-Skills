@@ -39,6 +39,8 @@ description: Use when starting any research writing task - establishes workflow 
 
 **在任何响应或行动之前，先调用相关技能。** 即使只有 1% 的可能性某个技能适用，你也应该调用它检查。
 
+用户只要求检查已给文字的防御性表达并提出改法时，直接调用 [peer-review](../peer-review/SKILL.md#防御性写作检查)。按原文顺序逐处审查。
+
 **中型或整篇论文任务必须先调用 `paper-orchestration`。** 中型任务包括：影响多个段落、一个以上小节、任一章节、文献论证链、实验/图表设计、或任何已出现质量失败的返工任务。`paper-orchestration` 负责阶段判断、任务包、子代理分发、两阶段 review 与 capability-use audit（能力使用审计）。
 
 ```dot
@@ -88,7 +90,7 @@ digraph skill_flow {
 
 ## 技能路由
 
-起草、翻译或润色中英文论文时，同时读取 [writing-core](../writing-core/SKILL.md#用词与句子)。交付前检查用词是否常见、句子是否易读，并核对术语、数据和限定条件。
+起草、翻译或润色中英文论文时，同时读取 [writing-core](../writing-core/SKILL.md#用词与句子)。交付前检查用词是否常见、句子是否易读，并核对术语、数据和限定条件。起草和修改时，按其中的发布会原则组织论证。
 
 | 任务类型 | 调用技能 |
 |----------|----------|
@@ -101,6 +103,7 @@ digraph skill_flow {
 | 画图 / 数据可视化 | figures-python |
 | 流程图 / 架构图 | figures-diagram |
 | 自审 / 检查 / 投稿准备 | peer-review |
+| 防御性写作 / 自我削弱表达 / 发布会原则审查 | peer-review（防御性写作检查） |
 | 统计分析 | statistical-analysis |
 | LaTeX 输出 / 模板使用 | latex-output |
 | 环境配置 / 安装问题 | environment-setup |

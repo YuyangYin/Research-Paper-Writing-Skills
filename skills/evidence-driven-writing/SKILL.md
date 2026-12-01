@@ -48,13 +48,13 @@ Only after the blueprint is complete may manuscript prose be written.
 
 ## Introduction Pattern
 
-A publishable technical Introduction usually follows this chain:
+Apply the [presentation principle](../writing-core/references/presentation-principle.md) to highlight the strongest contribution the evidence supports. Develop that contribution through the following steps.
 
 1. Application context and why the problem matters, supported by foundational or survey citations.
 2. Existing technical routes, grouped by method family rather than by paper list.
 3. Bottleneck cascade: what each route solves and what remains unsolved.
 4. Specific research gap that the proposed method can realistically address.
-5. Contributions written as prose or a short list only if the target style allows it.
+5. The proposed approach, its contribution, and the strongest result under the stated conditions. Use prose or a short list if the target style allows it.
 
 For computer science / engineering SCI drafts, integrate the most relevant related-work synthesis into the Introduction unless the locked outline explicitly requires a standalone Related Work chapter. The section must read as an argument: field pressure, existing routes, unresolved bottleneck, proposed position, and contribution boundary.
 
